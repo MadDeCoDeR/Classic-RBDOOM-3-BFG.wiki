@@ -5,7 +5,8 @@ For Windows you can easily download the pre-build binaries and extract them to t
 ## Linux
 For Linux you must:
 1) clone the repo by opening the terminal and typing 
->git clone https://github.com/MadDeCoDeR/Classic-RBDOOM-3-BFG.git (note: it might need to install git)
+>git clone https://github.com/MadDeCoDeR/Classic-RBDOOM-3-BFG.git 
+(note: it might need to install git)
 
 2) You need the following dependencies in order to compile Classic RBDoom3BFG with all features:
 On Debian or Ubuntu:
